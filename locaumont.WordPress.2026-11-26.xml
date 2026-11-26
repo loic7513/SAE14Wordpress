@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	<!-- generator="WordPress.com" created="2026-11-26 16:47"-->
+	<!-- generator="WordPress.com" created="2026-11-26 18:21"-->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -26,10 +26,10 @@
 >
 
 <channel>
-	<title>LoïcAumont</title>
+	<title>Loïc Aumont</title>
 	<link>https://space9992.wordpress.com</link>
-	<description></description>
-	<pubDate>Thu, 26 Nov 2026 16:47:55 +0000</pubDate>
+	<description>Étudiant en BUT Réseaux et Télécommunication à l&#039;IUT de Vitry</description>
+	<pubDate>Thu, 26 Nov 2026 18:21:04 +0000</pubDate>
 	<language>fr-FR</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
 	<wp:base_site_url>https://wordpress.com/</wp:base_site_url>
@@ -47,7 +47,7 @@
 	<generator>http://wordpress.com/</generator>
 <site xmlns="com-wordpress:feed-additions:1">259044129</site><image>
 		<url>https://s0.wp.com/i/webclip.png</url>
-		<title>LoïcAumont</title>
+		<title>Loïc Aumont</title>
 		<link>https://space9992.wordpress.com</link>
 	</image>
 	
@@ -59,14 +59,18 @@
 		<guid isPermaLink="false">http://space9992.wordpress.com/?page_id=1</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>Ceci est un exemple de page. À la différence des articles, qui sont affichés sur la page d’accueil de votre blog dans leur ordre de publication, les pages sont plutôt destinées à du contenu dont vous souhaitez qu’il soit toujours facilement accessible, comme votre présentation ou vos coordonnées. Cliquez sur le lien de modification pour modifier cette page ou <a title="Lien direct vers l’option Ajouter une nouvelle page sur votre tableau de bord" href="https://wordpress.com/page/259044129/new/">ajouter une autre page</a>.</p>
+<p>Étudiant en première année de BUT Réseaux et Télécommunications à Vitry, je développe des compétences en administration des réseaux, en télécommunications et en informatique. Ce site présente mon parcours, mes projets et les savoir-faire acquis au fil de ma formation. Vous y trouverez également des articles consacrés à la cybersécurité, les réseaux ou encore les nouvelles technologies.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>N'hésitez pas à <a href="https://space9992.wordpress.com/contact/">me contacter</a> ! </p>
 <!-- /wp:paragraph -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 		<wp:post_id>1</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-26 16:09:53]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-26 16:09:53]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-11-26 17:27:52]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-11-26 16:27:52]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 19:05:40]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 18:05:40]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[accueil]]></wp:post_name>
@@ -107,6 +111,10 @@
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
 		<wp:meta_value><![CDATA[286982183]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[19]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 					<item>
@@ -242,6 +250,837 @@
 		<wp:is_sticky>0</wp:is_sticky>
 										<category domain="wp_theme" nicename="pub-miko"><![CDATA[pub/miko]]></category>
 						<wp:postmeta>
+		<wp:meta_key><![CDATA[_publicize_pending]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[reseaux_et_telecommunication2-DtDZylo7]]></title>
+		<link>https://space9992.wordpress.com/reseaux_et_telecommunication2-dtdzylo7/</link>
+		<pubDate>Thu, 26 Nov 2026 17:06:00 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/reseaux_et_telecommunication2-dtdzylo7.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>10</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:06:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:06:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:06:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:06:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reseaux_et_telecommunication2-dtdzylo7]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/reseaux_et_telecommunication2-dtdzylo7.jpg]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/reseaux_et_telecommunication2-dtdzylo7.jpg]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:875;s:6:"height";i:500;s:4:"file";s:115:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/reseaux_et_telecommunication2-dtdzylo7.jpg";s:8:"filesize";i:43763;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Telecom]]></title>
+		<link>https://space9992.wordpress.com/telecom/</link>
+		<pubDate>Thu, 26 Nov 2026 17:08:36 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/telecom.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>11</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:08:36]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:08:36]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:08:36]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:08:36]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[telecom]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/telecom.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/telecom.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:600;s:6:"height";i:400;s:4:"file";s:85:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/telecom.webp";s:8:"filesize";i:74410;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Custom Styles]]></title>
+		<link>https://space9992.wordpress.com/2026/11/26/wp-global-styles-pub%2fretrospect/</link>
+		<pubDate>Thu, 26 Nov 2026 17:15:55 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">https://space9992.wordpress.com/2026/11/26/wp-global-styles-pub%2fretrospect/</guid>
+		<description></description>
+		<content:encoded><![CDATA[{"version":3,"isGlobalStylesUserThemeJSON":true}]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>12</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:15:55]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:15:55]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:15:56]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:15:56]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[wp-global-styles-pub%2fretrospect]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="wp_theme" nicename="pub-retrospect"><![CDATA[pub/retrospect]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_publicize_pending]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Custom Styles]]></title>
+		<link>https://space9992.wordpress.com/2026/11/26/wp-global-styles-pub%2fretrospect-2/</link>
+		<pubDate>Thu, 26 Nov 2026 17:15:55 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">https://space9992.wordpress.com/2026/11/26/wp-global-styles-pub%2fretrospect-2/</guid>
+		<description></description>
+		<content:encoded><![CDATA[{"version":3,"isGlobalStylesUserThemeJSON":true}]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>13</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:15:55]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:15:55]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:15:55]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:15:55]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[wp-global-styles-pub%2fretrospect-2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[wp_global_styles]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="wp_theme" nicename="pub-retrospect"><![CDATA[pub/retrospect]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[_publicize_pending]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Telecom]]></title>
+		<link>https://space9992.wordpress.com/accueil/telecom-2/</link>
+		<pubDate>Thu, 26 Nov 2026 17:28:39 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/telecom-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>18</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:28:39]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:28:39]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:28:39]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:28:39]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[telecom-2]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>1</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/telecom-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/telecom-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:600;s:6:"height";i:400;s:4:"file";s:87:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/telecom-1.webp";s:8:"filesize";i:74410;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Hardware,Cables,Connected,To,A,Internet,Network,Device,Technology,Closeup]]></title>
+		<link>https://space9992.wordpress.com/accueil/hardwarecablesconnectedtoainternetnetworkdevicetechnologycloseup/</link>
+		<pubDate>Thu, 26 Nov 2026 17:28:40 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/01201924829795-web-tete.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[hardware cables connected to a internet network device technology closeup]]></excerpt:encoded>
+		<wp:post_id>19</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:28:40]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:28:40]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:28:40]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:28:40]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[hardwarecablesconnectedtoainternetnetworkdevicetechnologycloseup]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>1</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/01201924829795-web-tete.jpg]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/01201924829795-web-tete.jpg]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1280;s:6:"height";i:720;s:4:"file";s:100:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/01201924829795-web-tete.jpg";s:8:"filesize";i:112346;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:12:"Shutterstock";s:6:"camera";s:0:"";s:7:"caption";s:73:"hardware cables connected to a internet network device technology closeup";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:72:"Copyright (c) 2024 VL-PhotoPro/Shutterstock.  No use without permission.";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:73:"Hardware,Cables,Connected,To,A,Internet,Network,Device,Technology,Closeup";s:11:"orientation";s:1:"1";s:8:"keywords";a:1:{i:0;s:64:"data,industry,network,computer,high,electronic,connection,commun";}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Contact]]></title>
+		<link>https://space9992.wordpress.com/?page_id=22</link>
+		<pubDate>Thu, 26 Nov 2026 17:38:12 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">https://space9992.wordpress.com/?page_id=22</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"Contact","categories":["contact","forms","_public_library_homepage"],"patternName":"a8c/centered-heading-with-contact-form"},"align":"full","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"480px"}} -->
+<div class="wp-block-group"><!-- wp:group {"align":"wide","layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group alignwide"><!-- wp:heading {"align":"wide","className":"is-contact-section-name","style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"typography":{"textAlign":"center"}}} -->
+<h2 class="wp-block-heading has-text-align-center alignwide is-contact-section-name" style="margin-top:0;margin-bottom:0">Contactez-nous</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"is-contact-description","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center is-contact-description">Bienvenue dans un monde de possibilités illimitées, où le voyage est aussi exaltant et où chaque instant est une opportunité.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:jetpack/contact-form {"subject":"Soumission du formulaire de contact","jetpackCRM":true,"salesforceData":{"organizationId":"","sendToSalesforce":false},"mailpoet":{"listId":null,"listName":null,"enabledForForm":false},"className":"is-style-default"} -->
+<div class="wp-block-jetpack-contact-form is-style-default"><!-- wp:jetpack/field-name {"id":"","fieldVariant":"name"} -->
+<div><!-- wp:jetpack/label {"label":"Name","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-name -->
+
+<!-- wp:jetpack/field-email {"id":"","required":true} -->
+<div><!-- wp:jetpack/label {"label":"Email","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-email -->
+
+<!-- wp:jetpack/field-textarea {"id":""} -->
+<div><!-- wp:jetpack/label {"label":"Message","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"type":"textarea","style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-textarea -->
+
+<!-- wp:jetpack/button {"element":"button","text":"Envoyer","width":"","align":"left","lock":{"remove":true}} /--></div>
+<!-- /wp:jetpack/contact-form --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>22</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:38:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:38:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:38:12]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:38:12]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[__trashed]]></wp:post_name>
+		<wp:status><![CDATA[trash]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_last_editor_used_jetpack]]></wp:meta_key>
+		<wp:meta_value><![CDATA[block-editor]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[286982183]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_trash_meta_status]]></wp:meta_key>
+		<wp:meta_value><![CDATA[draft]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_trash_meta_time]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1795714692]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_desired_post_slug]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Contact]]></title>
+		<link>https://space9992.wordpress.com/contact/</link>
+		<pubDate>Thu, 26 Nov 2026 17:38:24 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">https://space9992.wordpress.com/?page_id=25</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"Contact","categories":["contact"],"patternName":"a8c/centered-heading-with-contact-form"},"align":"full","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"480px"}} -->
+<div class="wp-block-group"><!-- wp:group {"align":"wide","layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group alignwide"><!-- wp:heading {"align":"wide","className":"is-contact-section-name","style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"typography":{"textAlign":"center"}}} -->
+<h2 class="wp-block-heading has-text-align-center alignwide is-contact-section-name" style="margin-top:0;margin-bottom:0">Contactez-moi</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"is-contact-description","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center is-contact-description"></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:jetpack/contact-form {"subject":"Soumission du formulaire de contact","jetpackCRM":true,"salesforceData":{"organizationId":"","sendToSalesforce":false},"mailpoet":{"listId":null,"listName":null,"enabledForForm":false},"className":"is-style-default"} -->
+<div class="wp-block-jetpack-contact-form is-style-default"><!-- wp:jetpack/field-name {"id":"","fieldVariant":"name"} -->
+<div><!-- wp:jetpack/label {"label":"Name","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-name -->
+
+<!-- wp:jetpack/field-email {"id":"","required":true} -->
+<div><!-- wp:jetpack/label {"label":"Email","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-email -->
+
+<!-- wp:jetpack/field-textarea {"id":""} -->
+<div><!-- wp:jetpack/label {"label":"Message","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"type":"textarea","style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-textarea -->
+
+<!-- wp:jetpack/button {"element":"button","text":"Envoyer","width":"","align":"left","lock":{"remove":true}} /--></div>
+<!-- /wp:jetpack/contact-form --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>25</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:38:24]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:38:24]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:38:24]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:38:24]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_last_editor_used_jetpack]]></wp:meta_key>
+		<wp:meta_value><![CDATA[block-editor]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_publicize_pending]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_elasticsearch_data_sharing_indexed_on]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026-11-26 17:36:33]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[À propos]]></title>
+		<link>https://space9992.wordpress.com/a-propos/</link>
+		<pubDate>Thu, 26 Nov 2026 18:01:10 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">https://space9992.wordpress.com/?page_id=30</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"About","categories":["about"],"patternName":"a8c/intro-tall-content-with-image-right"},"align":"full","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"blockGap":"var:preset|spacing|30"},"dimensions":{"minHeight":"100%"}},"layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between"}} -->
+<div class="wp-block-group alignfull" style="min-height:100%;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:heading {"fontSize":"x-large"} -->
+<h2 class="wp-block-heading has-x-large-font-size">À propos de moi</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"layout":{"type":"constrained","contentSize":"400px"}} -->
+<div class="wp-block-group"><!-- wp:paragraph -->
+<p><strong>Bonjour, je m'appelle Loïc Aumont et je suis étudiant en première année de BUT Réseaux et Télécommunications à l'IUT de Vitry.</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Intéressé par le réseaux, l'informatique et la cybersécurité, j'ai choisi cette formation pour comprendre comment les appareils communiquent et apprendre à mettre en place des réseaux fiables et sécurisés.</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Au cours de ma formation, je découvre, entre autre,  l'administration des réseaux, l'éléctronique et la création d'outils informatiques. J'ai notamment travaillé sur un TP de réseau, qui m'a appris à créer de petits réseaux locaux permettant de connecter des ordinateurs entres eux et à internet afin qu'ils puissent communiquer.</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Je suis plutôt à l'aise dans le travail équipe, les TP et les projet commun m'on notamment permis de développer cette compétence qui est  particulièrement utile en entreprise. En dehors des cours, je m'intéresse au football et aux jeux vidéos.</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Je recherche une alternance à partir de l'année prochaine. N'hésitez pas à me contacter !</strong></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p><em>Vous pouvez retrouver un résumé de <a href="https://space9992.wordpress.com/competences/">mes compétences</a></em></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"id":35,"aspectRatio":"3/4","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://space9992.wordpress.com/wp-content/uploads/2026/11/administrateur-systemes-reseaux-02.webp" alt="" class="wp-image-35" style="aspect-ratio:3/4;object-fit:cover" /></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>30</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 19:01:10]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 18:01:10]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 19:18:30]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 18:18:30]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[a-propos]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_publicize_pending]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_elasticsearch_data_sharing_indexed_on]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026-11-26 17:41:47]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_edit_last]]></wp:meta_key>
+		<wp:meta_value><![CDATA[286982183]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Console-administration-reseaux]]></title>
+		<link>https://space9992.wordpress.com/a-propos/console-administration-reseaux/</link>
+		<pubDate>Thu, 26 Nov 2026 17:59:01 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/console-administration-reseaux.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>31</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:59:01]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:59:01]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:59:01]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:59:01]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[console-administration-reseaux]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>30</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/console-administration-reseaux.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/console-administration-reseaux.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1200;s:6:"height";i:627;s:4:"file";s:108:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/console-administration-reseaux.webp";s:8:"filesize";i:52662;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Hardware,Cables,Connected,To,A,Internet,Network,Device,Technology,Closeup]]></title>
+		<link>https://space9992.wordpress.com/a-propos/hardwarecablesconnectedtoainternetnetworkdevicetechnologycloseup-2/</link>
+		<pubDate>Thu, 26 Nov 2026 17:59:10 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/01201924829795-web-tete-1.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[hardware cables connected to a internet network device technology closeup]]></excerpt:encoded>
+		<wp:post_id>32</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:59:10]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:59:10]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:59:10]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:59:10]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[hardwarecablesconnectedtoainternetnetworkdevicetechnologycloseup-2]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>30</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/01201924829795-web-tete-1.jpg]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/01201924829795-web-tete-1.jpg]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:1280;s:6:"height";i:720;s:4:"file";s:102:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/01201924829795-web-tete-1.jpg";s:8:"filesize";i:112346;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:12:"Shutterstock";s:6:"camera";s:0:"";s:7:"caption";s:73:"hardware cables connected to a internet network device technology closeup";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:72:"Copyright (c) 2024 VL-PhotoPro/Shutterstock.  No use without permission.";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:73:"Hardware,Cables,Connected,To,A,Internet,Network,Device,Technology,Closeup";s:11:"orientation";s:1:"1";s:8:"keywords";a:1:{i:0;s:64:"data,industry,network,computer,high,electronic,connection,commun";}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Telecom]]></title>
+		<link>https://space9992.wordpress.com/a-propos/telecom-3/</link>
+		<pubDate>Thu, 26 Nov 2026 18:00:06 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/telecom-1.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>33</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 19:00:06]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 18:00:06]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 19:00:06]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 18:00:06]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[telecom-3]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>30</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/telecom-1.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/telecom-1.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:600;s:6:"height";i:400;s:4:"file";s:87:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/telecom-1.webp";s:8:"filesize";i:74410;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[reseaux_et_telecommunication2-DtDZylo7]]></title>
+		<link>https://space9992.wordpress.com/a-propos/reseaux_et_telecommunication2-dtdzylo7-2/</link>
+		<pubDate>Thu, 26 Nov 2026 18:00:15 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/reseaux_et_telecommunication2-dtdzylo7-1.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>34</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 19:00:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 18:00:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 19:00:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 18:00:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reseaux_et_telecommunication2-dtdzylo7-2]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>30</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/reseaux_et_telecommunication2-dtdzylo7-1.jpg]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/reseaux_et_telecommunication2-dtdzylo7-1.jpg]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:875;s:6:"height";i:500;s:4:"file";s:117:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/reseaux_et_telecommunication2-dtdzylo7-1.jpg";s:8:"filesize";i:43763;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[administrateur-systemes-reseaux-02]]></title>
+		<link>https://space9992.wordpress.com/a-propos/administrateur-systemes-reseaux-02/</link>
+		<pubDate>Thu, 26 Nov 2026 18:00:39 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">http://space9992.files.wordpress.com/2026/11/administrateur-systemes-reseaux-02.webp</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>35</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 19:00:39]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 18:00:39]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 19:00:39]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 18:00:39]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[administrateur-systemes-reseaux-02]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>30</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://space9992.wordpress.com/wp-content/uploads/2026/11/administrateur-systemes-reseaux-02.webp]]></wp:attachment_url>
+											<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+		<wp:meta_value><![CDATA[/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/administrateur-systemes-reseaux-02.webp]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_metadata]]></wp:meta_key>
+		<wp:meta_value><![CDATA[a:6:{s:5:"width";i:640;s:6:"height";i:640;s:4:"file";s:112:"/home/wpcom/public_html/wp-content/blogs.dir/5cd/259044129/files/2026/11/administrateur-systemes-reseaux-02.webp";s:8:"filesize";i:126924;s:5:"sizes";a:0:{}s:10:"image_meta";a:13:{s:8:"aperture";s:1:"0";s:6:"credit";s:0:"";s:6:"camera";s:0:"";s:7:"caption";s:0:"";s:17:"created_timestamp";s:1:"0";s:9:"copyright";s:0:"";s:12:"focal_length";s:1:"0";s:3:"iso";s:1:"0";s:13:"shutter_speed";s:1:"0";s:5:"title";s:0:"";s:11:"orientation";s:1:"0";s:8:"keywords";a:0:{}s:3:"alt";s:0:"";}}]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Compétences]]></title>
+		<link>https://space9992.wordpress.com/competences/</link>
+		<pubDate>Thu, 26 Nov 2026 18:14:57 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">https://space9992.wordpress.com/?page_id=40</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"Pricing Table","categories":["featured"],"patternName":"a8c/services-three-column-pricing-table"},"align":"full","className":"alignfull is-style-default","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull is-style-default" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"align":"wide","className":"is-pricing-title","style":{"typography":{"textAlign":"center"}}} -->
+<h2 class="wp-block-heading has-text-align-center alignwide is-pricing-title">Compétences</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"metadata":{"name":"Sections"},"align":"wide"} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"metadata":{"name":"Section"}} -->
+<div class="wp-block-group"><!-- wp:columns {"metadata":{"name":"Items"},"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|20"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column {"metadata":{"name":"Item"},"className":"is-style-section-1","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"var:preset|spacing|30","right":"var:preset|spacing|30"},"blockGap":"32px"}}} -->
+<div class="wp-block-column is-style-section-1" style="padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)"><!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"className":"is-pricing-tier-name"} -->
+<h3 class="wp-block-heading is-pricing-tier-name">Réseau</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-price","fontSize":"small"} -->
+<p class="is-pricing-tier-price has-small-font-size"><em>réseau</em></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ Adressage IPv4</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ Câblage RJ45</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ Bases en administration réseau</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked"></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"metadata":{"name":"Item"},"className":"is-style-section-3","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"var:preset|spacing|30","right":"var:preset|spacing|30"},"blockGap":"32px"}}} -->
+<div class="wp-block-column is-style-section-3" style="padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)"><!-- wp:group {"metadata":{"name":"Pricing Title"},"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"className":"is-pricing-tier-name"} -->
+<h3 class="wp-block-heading is-pricing-tier-name">Informatique</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-price","fontSize":"small"} -->
+<p class="is-pricing-tier-price has-small-font-size"><em>informatique</em></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ Linux Et Windows</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ 100 Go de stockage</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ Bande passante illimitée</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ Designs illimités</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"metadata":{"name":"Item"},"className":"is-style-section-1","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"var:preset|spacing|30","right":"var:preset|spacing|30"},"blockGap":"32px"}}} -->
+<div class="wp-block-column is-style-section-1" style="padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--30)"><!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"className":"is-pricing-tier-name"} -->
+<h3 class="wp-block-heading is-pricing-tier-name">Langues</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-price","fontSize":"small"} -->
+<p class="is-pricing-tier-price has-small-font-size"><em>langues</em></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ Anglais niveau B2</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked">✓ Espagnol niveau A2</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked"></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-pricing-tier-service-checked"} -->
+<p class="is-pricing-tier-service-checked"></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>40</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 19:14:57]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 18:14:57]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 19:17:35]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 18:17:35]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[competences]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_publicize_pending]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_elasticsearch_data_sharing_indexed_on]]></wp:meta_key>
+		<wp:meta_value><![CDATA[2026-11-26 18:07:03]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Header]]></title>
+		<link>https://space9992.wordpress.com/2026/11/26/header/</link>
+		<pubDate>Thu, 26 Nov 2026 17:20:14 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">https://space9992.wordpress.com/2026/11/26/header/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"Header Container"},"align":"full","style":{"spacing":{"padding":{"right":"0","left":"0","top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"blockGap":"8px"},"position":{"type":"sticky","top":"0px"}},"layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--40);padding-right:0;padding-bottom:var(--wp--preset--spacing--40);padding-left:0"><!-- wp:site-title /-->
+
+<!-- wp:site-tagline /--></div>
+<!-- /wp:group -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>15</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:20:14]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:20:14]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 18:20:14]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 17:20:14]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[header]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[wp_template_part]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="wp_template_part_area" nicename="header"><![CDATA[header]]></category>
+		<category domain="wp_theme" nicename="pub-retrospect"><![CDATA[pub/retrospect]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+		<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_publicize_pending]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[sidebar]]></title>
+		<link>https://space9992.wordpress.com/2026/11/26/sidebar/</link>
+		<pubDate>Thu, 26 Nov 2026 17:20:14 +0000</pubDate>
+		<dc:creator><![CDATA[laumont380]]></dc:creator>
+		<guid isPermaLink="false">https://space9992.wordpress.com/2026/11/26/sidebar/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
+<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"8px"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"style":{"elements":{"link":{"color":{"text":"var:preset|color|theme-3"}}},"typography":{"textTransform":"none","fontStyle":"normal","fontWeight":"300"}},"textColor":"theme-3","fontSize":"x-small"} -->
+<h3 class="wp-block-heading has-theme-3-color has-text-color has-link-color has-x-small-font-size" style="font-style:normal;font-weight:300;text-transform:none">Pages</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://space9992.wordpress.com/">Accueil</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>À propos</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><a href="https://space9992.wordpress.com/competences/">Compétences</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Expériences</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><a href="https://space9992.wordpress.com/contact/">Contact</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"8px"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"></div>
+<!-- /wp:group -->
+
+<!-- wp:social-links {"iconColor":"foreground","iconColorValue":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dforeground)","className":"items-justified-left is-style-logos-only"} -->
+<ul class="wp-block-social-links has-icon-color items-justified-left is-style-logos-only"><!-- wp:social-link {"url":"laumont380@gmail.com","service":"mail"} /-->
+
+<!-- wp:social-link {"url":"#loic._amt","service":"instagram"} /-->
+
+<!-- wp:social-link {"url":"loic7513","service":"github"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:group -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>16</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 18:20:14]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 17:20:14]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 19:17:35]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 18:17:35]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[sidebar]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[wp_template_part]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="wp_theme" nicename="pub-retrospect"><![CDATA[pub/retrospect]]></category>
+		<category domain="wp_template_part_area" nicename="uncategorized"><![CDATA[uncategorized]]></category>
+						<wp:postmeta>
+		<wp:meta_key><![CDATA[origin]]></wp:meta_key>
+		<wp:meta_value><![CDATA[theme]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
 		<wp:meta_key><![CDATA[_publicize_pending]]></wp:meta_key>
 		<wp:meta_value><![CDATA[1]]></wp:meta_value>
 		</wp:postmeta>
